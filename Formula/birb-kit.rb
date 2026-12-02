@@ -1,8 +1,8 @@
 class BirbKit < Formula
   desc "Personal CLI toolkit"
   homepage "https://github.com/Le-Polemil/birb-kit"
-  url "https://github.com/Le-Polemil/birb-kit/archive/refs/tags/v0.6.0.tar.gz"
-  sha256 "9df0e4c3fec4cab83714936be0d2cfa122c12ef270ab04f5084bea907261ac74"
+  url "https://github.com/Le-Polemil/birb-kit/archive/refs/tags/v0.6.1.tar.gz"
+  sha256 "11ae3ca105b2f1bcd093ab9cd65a9e1dae7fa44de982b8736b9088f34d6572c5"
   license "MIT"
 
   depends_on "gh"
